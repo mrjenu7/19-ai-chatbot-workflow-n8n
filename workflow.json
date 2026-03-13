@@ -1,0 +1,17 @@
+{
+  "name": "AI Chatbot Workflow",
+  "nodes": [
+    {
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook"
+    },
+    {
+      "name": "AI Processor",
+      "type": "n8n-nodes-base.httpRequest"
+    },
+    {
+      "name": "Respond to User",
+      "type": "n8n-nodes-base.respondToWebhook"
+    }
+  ]
+}
